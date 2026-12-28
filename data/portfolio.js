@@ -1,3 +1,4 @@
+// Screenshots inlined as data URIs (see data/screens.js) because the push route cannot carry binary .webp files.
 import { bookingPage, businessPage, portfolioPage, storePage, tasksPage, workdeskPage } from "./screens.js";
 
 // Everything the page says about Swetha lives here.
@@ -49,6 +50,20 @@ export const EDUCATION = [
   { period: "2019 – 2020", title: "Class XII", place: "St. Joseph Girls Hr. Sec. School, Mannargudi · 71%" },
   { period: "2017 – 2018", title: "Class X", place: "Govt. Girls Hr. Sec. School, Koothanallur · 43%" },
 ];
+
+// The printed resume. Projects and skills are added from the lists below.
+export const RESUME = {
+  role: `${CONTACT.role}: ${CONTACT.focus}`,
+  summary: CONTACT.intro,
+  sections: [
+    { title: "Experience", items: EXPERIENCE },
+    { title: "Education", items: EDUCATION.slice(0, 2) },
+  ],
+};
+
+// The example a visitor can load into the job match.
+export const SAMPLE_JOB =
+  "Full stack web developer. You build responsive pages with React and TypeScript, write REST APIs in Spring Boot, work with MySQL, and maintain WordPress and WooCommerce sites. Git is required. Docker is a plus.";
 
 // ring: 0 = inner orbit, 2 = outer orbit in the hero solar system.
 // A skill without a ring appears only in the skill list.
@@ -177,6 +192,7 @@ export const PROJECTS = [
     stack: ["wordpress", "elementor", "woocommerce", "php"],
     image: businessPage,
     imageNote: "Sample project and picture, to be replaced.",
+    sample: true, // Left out of the resume.
     shape: "screen",
   },
 ];
