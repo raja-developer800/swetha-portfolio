@@ -1,5 +1,9 @@
-// Screenshots inlined as data URIs (see data/screens.js) because the push route cannot carry binary .webp files.
-import { bookingPage, businessPage, portfolioPage, storePage, tasksPage, workdeskPage } from "./screens.js";
+import { booking as bookingPage } from "./screens.js"; // embedded, see data/screens.js
+import { business as businessPage } from "./screens.js"; // embedded, see data/screens.js
+import { portfolio as portfolioPage } from "./screens.js"; // embedded, see data/screens.js
+import { store as storePage } from "./screens.js"; // embedded, see data/screens.js
+import { tasks as tasksPage } from "./screens.js"; // embedded, see data/screens.js
+import { workdesk as workdeskPage } from "./screens.js"; // embedded, see data/screens.js
 
 // Everything the page says about Swetha lives here.
 // Edit this file and the 3D scenes, the cards and the skill list all follow.

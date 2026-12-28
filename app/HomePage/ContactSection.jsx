@@ -8,8 +8,8 @@ export default function ContactSection() {
           Have a project in mind?
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-muted-foreground">
-          Let’s build something clean, fast and mobile-friendly. Pick what it needs. Each choice sends a train that waits for a green signal, and your email to me is
-          already started.
+          Let’s build something clean, fast and mobile-friendly. Pick what it needs. Then type your email and press Enter:
+          the train carries your message to me.
         </p>
       </div>
       <ContactHub />
