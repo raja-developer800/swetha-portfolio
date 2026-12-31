@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CalendarCheck, ShoppingCart, SquareKanban, Store, UserRound, UsersRound } from "lucide-react";
+import { CalendarCheck, MessagesSquare, ShoppingCart, SquareKanban, Store, UsersRound } from "lucide-react";
 import { PROJECTS } from "@/data/portfolio";
 
 const ICONS = {
@@ -9,7 +9,7 @@ const ICONS = {
   workdesk: UsersRound,
   booking: CalendarCheck,
   tasks: SquareKanban,
-  portfolio: UserRound,
+  chat: MessagesSquare,
   business: Store,
 };
 
